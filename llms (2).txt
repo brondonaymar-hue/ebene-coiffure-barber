@@ -1,0 +1,26 @@
+# TEP et LAURE Coiffure
+
+> Salon de coiffure pour femmes et hommes et onglerie à Yaoundé (Cameroun), en face de la Cité Universitaire de Ngoa-Ekélé. Service de coiffure à domicile à Yaoundé. Rendez-vous par WhatsApp.
+
+## Prestations
+- Pour elle : coupe et brushing, coloration et balayage, lissage et soins, tresses et tissages, coiffure de mariage, onglerie et pédicure (manucure, pose de vernis, nail art, soins des pieds).
+- Pour lui : coupe et dégradé, taille de barbe, rasage traditionnel, soins du visage, coloration et couverture des cheveux blancs.
+- À domicile : les coiffeurs se déplacent à Yaoundé, chez le client ou à son bureau, avec leur matériel (mariage, événement, coupe en famille).
+
+## Où
+Yaoundé, quartier de Ngoa-Ekélé, en face de la Cité Universitaire. L'adresse exacte est donnée sur WhatsApp.
+
+## Contact et rendez-vous
+- Femmes (soins, coiffures, onglerie) : WhatsApp et téléphone +237 6 95 34 79 25
+- Hommes et tout renseignement : WhatsApp et téléphone +237 6 56 77 35 78
+- Les rendez-vous se prennent par WhatsApp.
+
+## Tarifs et horaires
+Non publiés sur le site. À demander sur WhatsApp.
+
+## Pages
+- Accueil : https://tep-laure-coiffure.vercel.app/
+- Prestations : https://tep-laure-coiffure.vercel.app/#prestations
+- Coiffure à domicile : https://tep-laure-coiffure.vercel.app/#domicile
+- Où nous trouver : https://tep-laure-coiffure.vercel.app/#acces
+- Questions fréquentes : https://tep-laure-coiffure.vercel.app/#faq
